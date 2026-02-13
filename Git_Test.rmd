@@ -1,0 +1,17 @@
+---
+title: "Git_Test"
+author: "K Shank"
+date: "2026-02-13"
+output: html_document
+description:
+  this is a test of GitHub
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Roses are red, 
+Violets are blue,
+Git is cool,
+So are we.
