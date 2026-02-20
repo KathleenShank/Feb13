@@ -15,3 +15,5 @@ Roses are red,
 Violets are blue,
 Git is cool,
 So are we.
+
+This is a test of Git and GitHub.
